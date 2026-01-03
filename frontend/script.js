@@ -18,8 +18,12 @@ searchBtn.addEventListener("click", async () => {
     searchBtn.disabled = true;
 
     try {
-        // ✨ SMART LINK: using "/api/explain" works on both Localhost and Render
-        const response = await fetch("/api/explain", {
+        // ✨ DYNAMIC LINK: Auto-detects if running on Localhost or Render
+        // If on localhost (testing), force port 5001. If on Render, use relative path.
+        const isLocal = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+        const apiUrl = isLocal ? "http://localhost:5001/api/explain" : "/api/explain";
+
+        const response = await fetch(apiUrl, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ ingredients }),
@@ -36,7 +40,7 @@ searchBtn.addEventListener("click", async () => {
 
     } catch (error) {
         console.error("Fetch error:", error);
-        alert("Could not connect to the server.");
+        alert("Could not connect to the server. If testing locally, make sure the backend is running on port 5001.");
     } finally {
         loading.classList.add("hidden");
         searchBtn.disabled = false;
