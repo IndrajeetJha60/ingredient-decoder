@@ -1,0 +1,17 @@
+# Ignore dependency folders
+
+node_modules/
+package-lock.json
+
+# Ignore secrets
+
+.env
+
+# Ignore system files
+
+.DS_Store
+Thumbs.db
+
+# Ignore tool config
+
+.hintrc

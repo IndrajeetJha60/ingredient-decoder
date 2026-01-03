@@ -1,0 +1,672 @@
+{
+  "high fructose corn syrup": {
+    "description": "A liquid sweetener made from corn starch that has been processed to convert some glucose into fructose.",
+    "function": "Adds sweetness, texture, and extends shelf life.",
+    "concern": "Linked to obesity, diabetes, and fatty liver disease if consumed in excess."
+  },
+  "corn syrup": {
+    "description": "A food syrup which is made from the starch of corn and contains varying amounts of sugars.",
+    "function": "Humectant (keeps food moist), sweetener, and thickener.",
+    "concern": "High calorie sweetener; spikes blood sugar."
+  },
+  "red 40": {
+    "description": "A synthetic petroleum-based food dye (Allura Red AC).",
+    "function": "Provides a bright red color to candies, drinks, and snacks.",
+    "concern": "May cause hyperactivity in some sensitive children; contains benzidine (a carcinogen) in trace amounts."
+  },
+  "guar gum": {
+    "description": "A fiber derived from the seed of the guar plant.",
+    "function": "Thickener, stabilizer, and binder in ice creams and sauces.",
+    "concern": "Generally safe, but can cause gas, bloating, and cramps in large amounts."
+  },
+  "monosodium glutamate": {
+    "description": "A flavor enhancer derived from L-glutamic acid (MSG).",
+    "function": "Enhances savory (umami) flavor in soups, snacks, and seasoning blends.",
+    "concern": "Some people report headaches or flushing (MSG symptom complex), though studies show it is safe for most."
+  },
+  "sugar": {
+    "description": "Simple carbohydrate (sucrose) usually derived from sugar cane or beets.",
+    "function": "Provides sweetness and acts as a preservative.",
+    "concern": "High intake is linked to weight gain, tooth decay, and increased risk of heart disease."
+  },
+  "palm oil": {
+    "description": "An edible vegetable oil derived from the fruit of the oil palm trees.",
+    "function": "Provides texture, stability, and a high smoke point.",
+    "concern": "High in saturated fats; major environmental concerns regarding deforestation and habitat destruction."
+  },
+  "aspartame": {
+    "description": "A low-calorie artificial sweetener (Equal, NutraSweet).",
+    "function": "Sweetens food without adding calories.",
+    "concern": "Contains phenylalanine (unsafe for people with PKU); controversial but deemed safe by major health agencies."
+  },
+  "acesulfame potassium": {
+    "description": "A calorie-free sugar substitute (Ace-K), often blended with other sweeteners.",
+    "function": "Sweetener used in sodas and baked goods.",
+    "concern": "Contains methylene chloride (carcinogen) in processing, though final product is considered safe."
+  },
+  "sucralose": {
+    "description": "A no-calorie artificial sweetener (Splenda).",
+    "function": "Heat-stable sweetener for baking and drinks.",
+    "concern": "May affect gut bacteria balance and insulin sensitivity in some individuals."
+  },
+  "saccharin": {
+    "description": "One of the oldest artificial sweeteners (Sweet'N Low).",
+    "function": "Non-nutritive sweetener.",
+    "concern": "Previously linked to bladder cancer in rats, but delisted as a carcinogen in humans; metal aftertaste."
+  },
+  "stevia": {
+    "description": "A natural zero-calorie sweetener derived from the Stevia rebaudiana plant.",
+    "function": "Natural sugar substitute.",
+    "concern": "Generally safe; some people dislike the bitter aftertaste."
+  },
+  "xanthan gum": {
+    "description": "A polysaccharide produced by fermentation of sugar by bacteria.",
+    "function": "Thickener and stabilizer; prevents separation in dressings.",
+    "concern": "Safe for most; acts as a laxative if consumed in very large quantities."
+  },
+  "soy lecithin": {
+    "description": "A mixture of phospholipids derived from soybean oil.",
+    "function": "Emulsifier (keeps oil and water mixed) and non-stick agent.",
+    "concern": "Safe, but a concern for those with severe soy allergies."
+  },
+  "sunflower lecithin": {
+    "description": "A fatty substance extracted from sunflowers.",
+    "function": "Emulsifier and alternative to soy lecithin.",
+    "concern": "Generally safe; preferred by those avoiding soy."
+  },
+  "carrageenan": {
+    "description": "An additive extracted from red seaweed.",
+    "function": "Thickens and improves texture in dairy and milk alternatives.",
+    "concern": "Degraded forms can cause inflammation and digestive issues; controversial safety profile."
+  },
+  "sodium benzoate": {
+    "description": "A synthetic chemical preservative.",
+    "function": "Inhibits mold and bacteria growth in acidic foods like soda and pickles.",
+    "concern": "Can form benzene (a carcinogen) if combined with Vitamin C (Ascorbic Acid) and exposed to heat/light."
+  },
+  "potassium sorbate": {
+    "description": "A salt of sorbic acid found naturally in some berries but usually synthesized.",
+    "function": "Preservative that stops mold and yeast growth in wine, cheese, and baked goods.",
+    "concern": "Generally recognized as safe; rare allergic reactions."
+  },
+  "citric acid": {
+    "description": "An organic acid found in citrus fruits or produced by mold fermentation.",
+    "function": "Adds sour flavor and acts as a preservative.",
+    "concern": "Generally safe; can cause tooth enamel erosion in high amounts."
+  },
+  "ascorbic acid": {
+    "description": "The chemical name for Vitamin C.",
+    "function": "Nutrient supplement and preservative (prevents oxidation/browning).",
+    "concern": "Safe and beneficial; very high doses may cause stomach upset."
+  },
+  "yellow 5": {
+    "description": "A synthetic lemon-yellow azo dye (Tartrazine).",
+    "function": "Food coloring.",
+    "concern": "Linked to hyperactivity in children and allergic reactions (hives) in some people."
+  },
+  "yellow 6": {
+    "description": "A synthetic food dye (Sunset Yellow FCF).",
+    "function": "Provides orange color.",
+    "concern": "May cause allergic reactions in people sensitive to aspirin; linked to hyperactivity."
+  },
+  "blue 1": {
+    "description": "A synthetic blue dye (Brilliant Blue FCF).",
+    "function": "Food coloring in candy, beverages, and ice cream.",
+    "concern": "Generally safe; poorly absorbed by the body."
+  },
+  "blue 2": {
+    "description": "A synthetic royal blue dye (Indigotine).",
+    "function": "Food coloring found in baked goods and cereals.",
+    "concern": "Linked to brain tumors in male rats in high doses, though FDA considers it safe."
+  },
+  "caramel color": {
+    "description": "A water-soluble food coloring made by heating carbohydrates.",
+    "function": "Adds brown color to colas, sauces, and baked goods.",
+    "concern": "Some types (Class IV) contain 4-MEI, a potential carcinogen, though levels in food are regulated."
+  },
+  "titanium dioxide": {
+    "description": "An insoluble white mineral pigment.",
+    "function": "Whitening agent in candies, paints, and sunscreen.",
+    "concern": "Banned in the EU as a food additive due to concerns about genotoxicity (DNA damage); safe in US in limited amounts."
+  },
+  "annatto": {
+    "description": "A natural orange-red coloring derived from the seeds of the achiote tree.",
+    "function": "Natural food coloring for cheese and butter.",
+    "concern": "Safe for most, but can cause allergic reactions in sensitive individuals."
+  },
+  "cochineal extract": {
+    "description": "A red dye derived from the dried bodies of the female cochineal insect (Carmine).",
+    "function": "Natural red food coloring.",
+    "concern": "Can cause severe allergic reactions; not vegetarian/vegan/kosher."
+  },
+  "yeast extract": {
+    "description": "A flavoring made from yeast cells.",
+    "function": "Adds savory (umami) flavor; natural source of MSG.",
+    "concern": "Contains naturally occurring glutamates; avoided by those avoiding MSG."
+  },
+  "maltodextrin": {
+    "description": "A white powder made from corn, rice, potato starch, or wheat.",
+    "function": "Filler, thickener, and preservative.",
+    "concern": "High glycemic index (spikes blood sugar rapidly); processed."
+  },
+  "dextrose": {
+    "description": "A simple sugar chemically identical to glucose, usually made from corn.",
+    "function": "Sweetener and texturizer.",
+    "concern": "Rapidly raises blood sugar levels."
+  },
+  "sodium nitrite": {
+    "description": "A salt used for curing meat.",
+    "function": "Preserves pink color in meats and prevents botulism.",
+    "concern": "Can form nitrosamines (carcinogens) when cooked at high heat (like frying bacon)."
+  },
+  "sodium nitrate": {
+    "description": "A preservative used in processed meats.",
+    "function": "Curing agent.",
+    "concern": "Similar to nitrite; can damage blood vessels and increase heart disease risk."
+  },
+  "bha": {
+    "description": "Butylated Hydroxyanisole, a waxy solid.",
+    "function": "Antioxidant preservative that prevents fats/oils from going rancid.",
+    "concern": "Classified as 'reasonably anticipated to be a human carcinogen' by US Health Dept, though FDA considers it safe in small amounts."
+  },
+  "bht": {
+    "description": "Butylated Hydroytoluene.",
+    "function": "Antioxidant preservative often used with BHA in cereals and chips.",
+    "concern": "Long-term safety is debated; linked to liver and thyroid issues in animal studies."
+  },
+  "tbhq": {
+    "description": "Tertiary Butylhydroquinone.",
+    "function": "Antioxidant preservative used to extend shelf life of fats.",
+    "concern": "Linked to vision disturbances in animal studies at high doses; usage strictly limited."
+  },
+  "phosphoric acid": {
+    "description": "A colorless, odorless mineral acid.",
+    "function": "Acidifier in colas to give a tangy taste.",
+    "concern": "High intake is linked to lower bone density and kidney stones."
+  },
+  "calcium propionate": {
+    "description": "A naturally occurring organic salt.",
+    "function": "Mold inhibitor used primarily in bread and bakery products.",
+    "concern": "Linked to irritability and sleep disturbance in some children."
+  },
+  "soybean oil": {
+    "description": "Vegetable oil extracted from the seeds of the soybean.",
+    "function": "Cooking oil and ingredient in processed foods.",
+    "concern": "High in Omega-6 fatty acids which can be pro-inflammatory if not balanced with Omega-3s."
+  },
+  "canola oil": {
+    "description": "Oil derived from a variety of rapeseed.",
+    "function": "Versatile cooking oil with a neutral flavor.",
+    "concern": "Often highly processed using solvents like hexane."
+  },
+  "cottonseed oil": {
+    "description": "Cooking oil from the seeds of the cotton plant.",
+    "function": "Frying oil and ingredient in margarine.",
+    "concern": "Often highly refined; crops are heavily treated with pesticides."
+  },
+  "hydrogenated vegetable oil": {
+    "description": "Oil that has been treated with hydrogen to make it solid at room temperature.",
+    "function": "Increases shelf life and stability.",
+    "concern": "Fully hydrogenated is okay, but 'partially hydrogenated' creates Trans Fats, which are very harmful to heart health."
+  },
+  "wheat flour": {
+    "description": "Powder made from grinding wheat.",
+    "function": "Base for breads, pasta, and baked goods.",
+    "concern": "Contains gluten (harmful to Celiac disease patients); refined white flour lacks nutrients."
+  },
+  "enriched flour": {
+    "description": "Flour with specific nutrients returned to it that have been lost while being prepared.",
+    "function": "Baking base.",
+    "concern": "Processed; lacks fiber compared to whole wheat."
+  },
+  "salt": {
+    "description": "Sodium Chloride.",
+    "function": "Flavor enhancer and preservative.",
+    "concern": "Excess intake increases blood pressure and heart disease risk."
+  },
+  "sea salt": {
+    "description": "Salt produced by the evaporation of seawater.",
+    "function": "Flavoring.",
+    "concern": "Nutritionally similar to table salt; same sodium risks."
+  },
+  "baking soda": {
+    "description": "Sodium Bicarbonate.",
+    "function": "Leavening agent (makes dough rise).",
+    "concern": "High sodium content."
+  },
+  "vinegar": {
+    "description": "A liquid consisting mainly of acetic acid and water.",
+    "function": "Preservative and flavoring.",
+    "concern": "Highly acidic; can irritate throat or erode enamel if undiluted."
+  },
+  "whey protein": {
+    "description": "A mixture of proteins isolated from whey, the liquid part of milk that separates during cheese production.",
+    "function": "Protein supplement and texture enhancer.",
+    "concern": "Safe for most; avoid if lactose intolerant or allergic to dairy."
+  },
+  "casein": {
+    "description": "The main protein found in milk and cheese.",
+    "function": "Protein source and binding agent.",
+    "concern": "Common allergen; distinct from lactose intolerance."
+  },
+  "modified food starch": {
+    "description": "Starch (corn, wheat, potato) that has been chemically or physically treated.",
+    "function": "Thickener, stabilizer, or emulsifier.",
+    "concern": "Generally safe; often processed; may contain gluten depending on the source."
+  },
+  "pectin": {
+    "description": "A starch found in the cell walls of fruits and vegetables.",
+    "function": "Gelling agent for jams and jellies.",
+    "concern": "Very safe; acts as a soluble fiber."
+  },
+  "gelatin": {
+    "description": "Protein obtained by boiling skin, tendons, and ligaments of animals.",
+    "function": "Gelling agent in candies and marshmallows.",
+    "concern": "Not vegetarian/vegan; generally safe."
+  },
+  "erythritol": {
+    "description": "A sugar alcohol found naturally in some fruits.",
+    "function": "Low-calorie sweetener.",
+    "concern": "Generally safe but can cause digestive issues/gas if consumed in large amounts."
+  },
+  "xylitol": {
+    "description": "A sugar alcohol used as a naturally occurring sugar substitute.",
+    "function": "Sweetener in gum and toothpaste (prevents cavities).",
+    "concern": "Extremely toxic to dogs; causes digestive issues in humans in large doses."
+  },
+  "sorbitol": {
+    "description": "A sugar alcohol found in fruits and plants.",
+    "function": "Sweetener and humectant (moisture keeper).",
+    "concern": "Can have a laxative effect and cause bloating if eaten in excess."
+  },
+  "maltitol": {
+    "description": "A sugar alcohol used as a sugar substitute.",
+    "function": "Sweetener in sugar-free candy.",
+    "concern": "High glycemic index for a sugar alcohol; causes significant gas and diarrhea in some."
+  },
+  "invert sugar": {
+    "description": "A mixture of glucose and fructose obtained by splitting sucrose.",
+    "function": "Retains moisture and keeps baked goods soft.",
+    "concern": "Metabolically similar to table sugar; contributes to added sugar intake."
+  },
+  "natural flavors": {
+    "description": "Flavoring agents derived from plant or animal sources.",
+    "function": "Enhances taste.",
+    "concern": "Vague term; chemical composition can be similar to artificial flavors; source is not disclosed."
+  },
+  "artificial flavors": {
+    "description": "Flavoring agents synthesized in a lab.",
+    "function": "Mimics natural tastes at a lower cost.",
+    "concern": "Vague term; generally considered safe but lacks transparency."
+  },
+  "calcium carbonate": {
+    "description": "A dietary supplement and food additive.",
+    "function": "Calcium source; anti-caking agent; acidity regulator.",
+    "concern": "Excess calcium can cause kidney stones."
+  },
+  "magnesium stearate": {
+    "description": "A salt containing two stearic acids and magnesium.",
+    "function": "Flow agent (prevents ingredients from sticking to equipment) in supplements.",
+    "concern": "Generally recognized as safe; subject of internet myths about immune suppression which are unfounded."
+  },
+  "cellulose gum": {
+    "description": "Carboxymethyl cellulose (CMC), derived from plant fibers.",
+    "function": "Thickener and texture modifier.",
+    "concern": "Generally safe; insoluble fiber."
+  },
+  "microcrystalline cellulose": {
+    "description": "Refined wood pulp.",
+    "function": "Anti-caking agent and texturizer.",
+    "concern": "Passes through digestion mostly unabsorbed; generally safe."
+  },
+  "honey": {
+    "description": "A sweet, viscous food substance made by honey bees.",
+    "function": "Natural sweetener.",
+    "concern": "High in sugar; should not be given to infants under 1 year due to botulism risk."
+  },
+  "agave nectar": {
+    "description": "A sweetener commercially produced from several species of agave.",
+    "function": "Vegan sweetener alternative to honey.",
+    "concern": "Very high in fructose (higher than high fructose corn syrup), which can be hard on the liver."
+  },
+  "maple syrup": {
+    "description": "Syrup made from the xylem sap of sugar maple, red maple, or black maple trees.",
+    "function": "Natural sweetener.",
+    "concern": "High sugar content; look for '100% pure' to avoid corn syrup blends."
+  },
+  "molasses": {
+    "description": "Viscous by-product of refining sugarcane or sugar beets.",
+    "function": "Sweetener with distinct flavor; adds moisture.",
+    "concern": "High sugar content, though Blackstrap molasses contains some minerals like iron."
+  },
+  "caffeine": {
+    "description": "A central nervous system stimulant.",
+    "function": "Increases alertness; flavor additive.",
+    "concern": "Can cause anxiety, insomnia, and heart palpitations in high doses."
+  },
+  "riboflavin": {
+    "description": "Vitamin B2.",
+    "function": "Essential for energy production; often added to flour/grains.",
+    "concern": "Safe water-soluble vitamin; excess turns urine bright yellow."
+  },
+  "niacin": {
+    "description": "Vitamin B3.",
+    "function": "Helps convert food into energy; added to enriched flour.",
+    "concern": "High doses can cause 'niacin flush' (red skin/itching)."
+  },
+  "folic acid": {
+    "description": "Synthetic form of Folate (Vitamin B9).",
+    "function": "Added to grains to prevent birth defects.",
+    "concern": "Safe and crucial for pregnancy; high intake might mask Vitamin B12 deficiency."
+  },
+  "thiamin mononitrate": {
+    "description": "Synthetic form of Vitamin B1.",
+    "function": "Added to enriched flour to replace nutrients lost in processing.",
+    "concern": "Safe and essential for nerve function."
+  },
+  "ferrous sulfate": {
+    "description": "A type of iron.",
+    "function": "Iron fortification in cereals and breads.",
+    "concern": "Essential mineral; very high doses can be toxic to children."
+  },
+  "soy protein isolate": {
+    "description": "Highly refined protein from soybeans.",
+    "function": "Increases protein content in bars and veggie burgers.",
+    "concern": "Processed; extracted using hexane; concern for soy allergies."
+  },
+  "hydrolyzed vegetable protein": {
+    "description": "Protein that has been broken down into amino acids.",
+    "function": "Flavor enhancer.",
+    "concern": "Contains MSG created during the breakdown process."
+  },
+  "disodium inosinate": {
+    "description": "A food additive often used with MSG.",
+    "function": "Flavor enhancer.",
+    "concern": "Safe for most, but those with gout should avoid it as it breaks down into uric acid."
+  },
+  "disodium guanylate": {
+    "description": "A food additive often derived from fish or seaweed.",
+    "function": "Flavor enhancer used with MSG.",
+    "concern": "Safe for most; not vegan if derived from fish; avoid if you have gout."
+  },
+  "polysorbate 80": {
+    "description": "An emulsifier derived from polyethoxylated sorbitan and oleic acid.",
+    "function": "Keeps ingredients mixed (like in pickles or ice cream).",
+    "concern": "May impact gut bacteria and increase inflammation in animal studies."
+  },
+  "mono and diglycerides": {
+    "description": "Fats used as emulsifiers.",
+    "function": "Extends shelf life and improves texture.",
+    "concern": "May contain small amounts of trans fats; often derived from soybean or palm oil."
+  },
+  "calcium chloride": {
+    "description": "A salt of calcium and chlorine.",
+    "function": "Firming agent (keeps pickles crunchy) and electrolyte.",
+    "concern": "Generally safe; salty taste."
+  },
+  "lactic acid": {
+    "description": "Organic acid produced by fermentation.",
+    "function": "Preservative and flavor enhancer (adds tang).",
+    "concern": "Safe; naturally occurs in yogurt and sourdough."
+  },
+  "malic acid": {
+    "description": "Organic acid found in apples.",
+    "function": "Flavoring agent (adds tartness).",
+    "concern": "Safe; common in sour candies."
+  },
+  "tartaric acid": {
+    "description": "Organic acid found in grapes and bananas.",
+    "function": "Flavor enhancer and antioxidant.",
+    "concern": "Safe; key ingredient in cream of tartar."
+  },
+  "silicon dioxide": {
+    "description": "Also known as silica (sand).",
+    "function": "Anti-caking agent (stops powder from clumping).",
+    "concern": "Safe in food amounts; passes through body without digestion."
+  },
+  "sodium acid pyrophosphate": {
+    "description": "An edible phosphoric salt.",
+    "function": "Leavening agent found in baking powder; prevents discoloration in potatoes.",
+    "concern": "Safe in moderation; excess phosphate intake can be hard on kidneys."
+  },
+  "potassium bromate": {
+    "description": "An oxidizer used to strengthen bread dough.",
+    "function": "Improves rise in baking.",
+    "concern": "Classified as a possible human carcinogen; banned in EU, Canada, and Brazil, but legal in US."
+  },
+  "azodicarbonamide": {
+    "description": "Chemical dough conditioner (ADA).",
+    "function": "Whitens flour and conditions dough.",
+    "concern": "Known as the 'yoga mat chemical'; banned in EU/Australia; breaks down into semicarbazide which may be carcinogenic."
+  },
+  "calcium disodium edta": {
+    "description": "A salt of edetic acid.",
+    "function": "Preservative; prevents flavor loss and color changes.",
+    "concern": "Generally safe; binds to minerals."
+  },
+  "sodium erythorbate": {
+    "description": "A salt of erythorbic acid (cousin to Vitamin C).",
+    "function": "Preservative; maintains color in cured meats.",
+    "concern": "Generally safe; sensitive individuals may experience dizziness."
+  },
+  "polydextrose": {
+    "description": "A synthetic polymer of glucose.",
+    "function": "Adds bulk and fiber to low-calorie foods.",
+    "concern": "Can cause laxative effects in high amounts (over 15g)."
+  },
+  "natamycin": {
+    "description": "A natural antifungal agent produced by bacteria.",
+    "function": "Preservative on cheese surfaces.",
+    "concern": "Generally safe; used in very small amounts."
+  },
+  "sulfur dioxide": {
+    "description": "A chemical compound used as a preservative.",
+    "function": "Prevents browning in dried fruits (apricots, raisins).",
+    "concern": "Can cause severe asthma attacks in sulfite-sensitive individuals."
+  },
+  "paprika oleoresin": {
+    "description": "Oil-soluble extract from paprika.",
+    "function": "Natural orange/red coloring.",
+    "concern": "Safe; purely aesthetic."
+  },
+  "turmeric oleoresin": {
+    "description": "Extract from turmeric root.",
+    "function": "Natural yellow coloring.",
+    "concern": "Safe and anti-inflammatory."
+  },
+  "beta carotene": {
+    "description": "Red-orange pigment found in plants/fruits.",
+    "function": "Coloring agent and Vitamin A source.",
+    "concern": "Safe and beneficial."
+  },
+  "propylene glycol": {
+    "description": "A synthetic liquid substance.",
+    "function": "Solvent for food colors and flavors; humectant.",
+    "concern": "Generally recognized as safe (GRAS) by FDA, though controversial due to its use in antifreeze (different grade)."
+  },
+  "glycerin": {
+    "description": "A sweet, syrupy liquid (Glycerol).",
+    "function": "Humectant (keeps food moist) and low-glycemic sweetener.",
+    "concern": "Safe; generally vegetable-derived."
+  },
+  "tapioca starch": {
+    "description": "Starch extracted from the cassava root.",
+    "function": "Gluten-free thickener and binder.",
+    "concern": "Safe; high carbohydrate content."
+  },
+  "rice flour": {
+    "description": "Flour made from finely milled rice.",
+    "function": "Gluten-free alternative to wheat flour.",
+    "concern": "Safe; often high glycemic index if white rice flour."
+  },
+  "autolyzed yeast extract": {
+    "description": "Yeast cells that have been broken down.",
+    "function": "Flavor enhancer (umami).",
+    "concern": "Contains free glutamates (MSG-like)."
+  },
+  "protein": {
+    "description": "Essential macronutrient needed for building and repairing tissues, enzymes, and hormones.",
+    "function": "Nutrition fortification.",
+    "concern": "High intake generally safe for healthy individuals; specific proteins (gluten, soy, dairy) are common allergens."
+  },
+  "lactose": {
+    "description": "The natural sugar found in milk and dairy products.",
+    "function": "Sweetener and carrier for flavorings.",
+    "concern": "Causes digestive distress (bloating, gas, diarrhea) in people with lactose intolerance."
+  },
+  "calcium": {
+    "description": "Essential mineral for bone health and muscle function.",
+    "function": "Nutrient supplement.",
+    "concern": "Essential for health; very high intake from supplements can cause kidney stones."
+  },
+  "fiber": {
+    "description": "Indigestible plant material (also spelled fibre).",
+    "function": "Improves digestion and regulates blood sugar.",
+    "concern": "Essential for health; sudden high intake can cause gas and bloating."
+  },
+  "benzene": {
+    "description": "A carcinogenic chemical contaminant, not an intentional ingredient.",
+    "function": "None in food.",
+    "concern": "Can form in soft drinks containing both Vitamin C (Ascorbic Acid) and Sodium Benzoate when exposed to heat/light."
+  },
+  "gluten": {
+    "description": "A protein found in wheat, barley, and rye.",
+    "function": "Provides elasticity to dough.",
+    "concern": "Dangerous for people with Celiac disease; causes sensitivity in others."
+  },
+  "fat": {
+    "description": "A macronutrient also known as lipid; the most concentrated source of energy.",
+    "function": "Energy storage, cell membrane structure, hormone production, absorption of fat-soluble vitamins.",
+    "concern": "High intake increases calorie consumption; type of fat matters more than total amount."
+  },
+  "saturated fat": {
+    "description": "Fat molecules that have no double bonds between carbon molecules because they are saturated with hydrogen molecules.",
+    "function": "Energy source; structural component of cells.",
+    "concern": "Can raise LDL cholesterol levels; limit intake to support heart health."
+  },
+  "trans fat": {
+    "description": "Unsaturated fats with trans-isomer fatty acids, mostly artificial (hydrogenated oils).",
+    "function": "Increases shelf life and stability of processed foods.",
+    "concern": "Highly dangerous; increases 'bad' LDL cholesterol and lowers 'good' HDL cholesterol; increases heart disease risk."
+  },
+  "polyunsaturated fat": {
+    "description": "Fat molecules that have more than one unsaturated carbon bond (e.g., Omega-3, Omega-6).",
+    "function": "Essential fats required for normal body functions.",
+    "concern": "Healthy in moderation; high intake of Omega-6 without enough Omega-3 can be pro-inflammatory."
+  },
+  "monounsaturated fat": {
+    "description": "Fat molecules that have one unsaturated carbon bond (e.g., olive oil).",
+    "function": "Reduces bad cholesterol levels.",
+    "concern": "Generally heart-healthy when used to replace saturated/trans fats."
+  },
+  "cholesterol": {
+    "description": "A waxy, fat-like substance found in all the cells in your body.",
+    "function": "Needed to make hormones, vitamin D, and substances that help you digest foods.",
+    "concern": "High levels of LDL cholesterol in blood can lead to plaque buildup in arteries (atherosclerosis)."
+  },
+  "carbohydrates": {
+    "description": "Macronutrient group that includes sugars, starches, and fiber.",
+    "function": "Primary energy source for the body.",
+    "concern": "Quality matters; complex carbs (fiber/starch) are better than simple carbs (sugar)."
+  },
+  "added sugars": {
+    "description": "Sugars and syrups that are added to foods or beverages when they are processed or prepared.",
+    "function": "Sweetening and preservation.",
+    "concern": "Contributes to obesity, type 2 diabetes, and heart disease; provides empty calories."
+  },
+  "vitamin a": {
+    "description": "Retinol; a fat-soluble vitamin.",
+    "function": "Important for normal vision, the immune system, and reproduction.",
+    "concern": "Deficiency causes night blindness; excess (toxicity) can cause liver damage."
+  },
+  "vitamin d": {
+    "description": "Fat-soluble vitamin produced by the body when exposed to sunlight.",
+    "function": "Helps body absorb calcium for strong bones.",
+    "concern": "Deficiency leads to rickets/osteoporosis; toxicity causes nausea/vomiting/calcium buildup."
+  },
+  "vitamin e": {
+    "description": "Tocopherol; a fat-soluble antioxidant.",
+    "function": "Protects cells from damage; boosts immune system.",
+    "concern": "Very high doses can increase risk of bleeding (interferes with clotting)."
+  },
+  "vitamin k": {
+    "description": "Phylloquinone; a fat-soluble vitamin.",
+    "function": "Essential for blood clotting and healthy bones.",
+    "concern": "Interferes with blood-thinning medications like Warfarin."
+  },
+  "vitamin b6": {
+    "description": "Pyridoxine; water-soluble vitamin.",
+    "function": "Involved in brain development and metabolism.",
+    "concern": "Long-term high doses from supplements can cause nerve damage."
+  },
+  "vitamin b12": {
+    "description": "Cobalamin; water-soluble vitamin.",
+    "function": "Keeps nerve and blood cells healthy; helps make DNA.",
+    "concern": "Deficiency causes anemia and fatigue; essential for vegans to supplement."
+  },
+  "potassium": {
+    "description": "A mineral and electrolyte.",
+    "function": "Helps muscles work, including the heart; offsets effects of sodium.",
+    "concern": "Deficiency causes muscle cramps; excess (hyperkalemia) can stop the heart."
+  },
+  "magnesium": {
+    "description": "Mineral involved in over 300 enzyme systems.",
+    "function": "Regulates muscle/nerve function, blood sugar, and blood pressure.",
+    "concern": "Deficiency linked to muscle twitches and mental disorders; safe from food, high supplement doses cause diarrhea."
+  },
+  "zinc": {
+    "description": "Trace mineral.",
+    "function": "Immune system function, wound healing, and sense of taste/smell.",
+    "concern": "Excess intake interferes with copper absorption."
+  },
+  "iodine": {
+    "description": "Trace mineral found in seafood and iodized salt.",
+    "function": "Essential for thyroid hormones which control metabolism.",
+    "concern": "Deficiency causes goiter (swollen neck) and developmental issues."
+  },
+  "iron": {
+    "description": "Mineral needed for hemoglobin.",
+    "function": "Transports oxygen in the blood.",
+    "concern": "Deficiency causes anemia; excess is toxic and damages organs (hemochromatosis)."
+  },
+  "selenium": {
+    "description": "Trace mineral.",
+    "function": "Antioxidant; crucial for reproduction and thyroid function.",
+    "concern": "Narrow safety margin; excess causes hair loss and nerve damage."
+  },
+  "omega-3 fatty acids": {
+    "description": "Essential polyunsaturated fats (ALA, EPA, DHA).",
+    "function": "Anti-inflammatory; crucial for heart and brain health.",
+    "concern": "Beneficial; blood thinning effect in very high doses."
+  },
+  "omega-6 fatty acids": {
+    "description": "Essential polyunsaturated fats.",
+    "function": "Energy source; pro-inflammatory immune response.",
+    "concern": "Modern diet often has too much Omega-6 vs Omega-3, promoting chronic inflammation."
+  },
+  "sodium": {
+    "description": "Mineral and electrolyte.",
+    "function": "Fluid balance and nerve transmission.",
+    "concern": "Excess intake increases blood pressure and risk of stroke/heart failure."
+  },
+  "manganese": {
+    "description": "Trace mineral.",
+    "function": "Bone formation and metabolism of carbs/cholesterol.",
+    "concern": "Toxicity is rare but affects the nervous system (similar to Parkinson's)."
+  },
+  "copper": {
+    "description": "Trace mineral.",
+    "function": "Red blood cell formation; healthy vessels/nerves.",
+    "concern": "Excess is toxic to the liver; deficiency leads to anemia."
+  },
+  "water": {
+    "description": "H2O; the basis of fluids in living organisms.",
+    "function": "Hydration, temperature regulation, waste removal.",
+    "concern": "Dehydration is dangerous; extreme excess causes hyponatremia (diluted blood sodium)."
+  },
+  "calories": {
+    "description": "A unit of energy.",
+    "function": "Measure of energy provided by food.",
+    "concern": "Consuming more calories than burned leads to weight gain."
+  }
+}
